@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "SprintRun Shoes", "price": 89, "category": "Shoes", "description": "Lightweight running shoes for daily training", "rating": 4.5 },
+  { "id": 2, "name": "TrailMaster Shoes", "price": 129, "category": "Shoes", "description": "Grip and support for trail runners", "rating": 4.2 },
+  { "id": 3, "name": "Aero Wireless Headphones", "price": 299, "category": "Electronics", "description": "Noise-cancelling over-ear wireless", "rating": 4.7 },
+  { "id": 4, "name": "Pocket Buds", "price": 79, "category": "Electronics", "description": "True wireless earbuds with mic", "rating": 4.0 },
+  { "id": 5, "name": "Organic Coffee Beans", "price": 18, "category": "Grocery", "description": "Single-origin medium roast", "rating": 4.4 },
+  { "id": 6, "name": "ChefPro Knife Set", "price": 159, "category": "Home", "description": "Stainless steel 6-piece set", "rating": 4.6 },
+  { "id": 7, "name": "Comfort Pillow", "price": 39, "category": "Home", "description": "Memory foam ergonomic pillow", "rating": 4.1 },
+  { "id": 8, "name": "FitPlus Yoga Mat", "price": 35, "category": "Sports", "description": "Non-slip, 6mm thick mat", "rating": 4.3 },
+  { "id": 9, "name": "Data Structures in TypeScript", "price": 45, "category": "Books", "description": "Hands-on guide for TS devs", "rating": 4.8 },
+  { "id": 10, "name": "Espresso Maker", "price": 119, "category": "Home", "description": "Compact espresso machine", "rating": 4.2 }
+]
